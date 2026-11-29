@@ -1,9 +1,9 @@
 {
-  "tempC": 20.5,
-  "humidity": 91,
+  "tempC": 19.9,
+  "humidity": 88,
   "precipitationMm": 0,
-  "code": 2,
-  "label": "Partly cloudy",
-  "observedAt": "2026-11-28T21:00",
-  "fetchedAt": "2026-11-28T15:40:40.377Z"
+  "code": 1,
+  "label": "Mainly clear",
+  "observedAt": "2026-11-29T21:00",
+  "fetchedAt": "2026-11-29T15:41:54.185Z"
 }
