@@ -1,10 +1,10 @@
 <p align="center">
-  <!--POSTER:START--><img src="out/styles/linocut.png" alt="Idukki reservoir, water level shown by colour" width="100%"><!--POSTER:END--><br>
+  <!--POSTER:START--><img src="out/styles/auburn-teal.png" alt="Idukki reservoir, water level shown by colour" width="100%"><!--POSTER:END--><br>
   <img src="out/level-bar.svg" alt="Water level colour scale, low to full" width="100%">
 </p>
 
 <!--LEVEL:START-->
-Location: [Idukki reservoir](https://en.wikipedia.org/wiki/Idukki_Dam) · Water level: `2368.1 ft` / `2403 ft` (62.16% capacity) · Last updated: 30/11/2026 11:00 AM
+Location: [Idukki reservoir](https://en.wikipedia.org/wiki/Idukki_Dam) · Water level: `2367.98 ft` / `2403 ft` (62.04% capacity) · Last updated: 01/12/2026 11:00 AM
 <!--LEVEL:END-->
 
 ---
