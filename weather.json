@@ -1,0 +1,9 @@
+{
+  "tempC": 17.5,
+  "humidity": 88,
+  "precipitationMm": 0,
+  "code": 3,
+  "label": "Overcast",
+  "observedAt": "2026-12-13T03:45",
+  "fetchedAt": "2026-12-12T22:27:12.640Z"
+}
