@@ -1,9 +1,9 @@
 {
-  "tempC": 21.9,
-  "humidity": 62,
+  "tempC": 19.5,
+  "humidity": 75,
   "precipitationMm": 0,
-  "code": 3,
-  "label": "Overcast",
-  "observedAt": "2026-12-20T18:00",
-  "fetchedAt": "2026-12-20T12:36:19.040Z"
+  "code": 0,
+  "label": "Clear sky",
+  "observedAt": "2026-12-21T21:15",
+  "fetchedAt": "2026-12-21T15:45:03.829Z"
 }
