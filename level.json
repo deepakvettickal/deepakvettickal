@@ -2,17 +2,17 @@
   "reservoir": "Idukki",
   "unit": "ft",
   "frl": 2403,
-  "level": 2365.02,
-  "rule": 2400.03,
+  "level": 2364.9,
+  "rule": 2403,
   "alerts": {
-    "blue": 2392.03,
-    "orange": 2398.03,
-    "red": 2399.03
+    "blue": 2395,
+    "orange": 2401,
+    "red": 2402
   },
-  "percent": 59.16,
+  "percent": 59.04,
   "remarks": null,
-  "reportDate": "21/12/2026",
+  "reportDate": "22/12/2026",
   "reportTime": "11:00 AM",
-  "fetchedAt": "2026-12-21T15:45:03.357Z",
-  "source": "https://sdma.kerala.gov.in/wp-content/uploads/2026/12/KSEB-SITE-19.pdf"
+  "fetchedAt": "2026-12-22T14:20:44.357Z",
+  "source": "https://sdma.kerala.gov.in/wp-content/uploads/2026/12/KSEB-SITE-20.pdf"
 }
